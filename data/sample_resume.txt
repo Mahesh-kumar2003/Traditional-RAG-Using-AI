@@ -1,0 +1,55 @@
+SUMMARY
+DevOps and Backend Engineer experienced in CI/CD automation, cloud infrastructure, containerization, and AIpowered applications using Jenkins, Docker, Kubernetes, Terraform, AWS, FastAPI, Redis, and LLM technologies.
+
+EDUCATION
+MTech Integrated Software Engineering , Vellore Institute of Technology
+CGPA : 8.66
+2021 – 2026
+
+CORE COMPETENCIES & SKILLS
+DevOps & CI/CD: Jenkins, Maven, SonarQube, Docker, Kubernetes, Helm, Terraform, Ansible
+Cloud & Monitoring: AWS (EC2, S3, VPC, IAM, CloudWatch), Prometheus, Grafana
+Backend & AI: Spring Boot, FastAPI, Redis, Celery, Qdrant, Ollama, REST APIs
+Programming & Tools: Python, Shell Scripting, Git, GitHub, Linux, Jira, Slack
+
+INTERNSHIP EXPERIENCE
+DevOps, MLOps & Backend Intern | PraVyuha Tech Solution LLP Jul 2025 – May 2026
+•Built and maintained 8+ Jenkins CI/CD pipelines integrating Maven, SonarQube, and JFrog Artifactory, reducing
+deployment time by 40%.
+•Containerized and deployed 15+ microservices using Docker with Prometheus and Grafana monitoring, while
+engineering a real-time AI chatbot using FastAPI, Redis, Qdrant, Ollama, and Celery.
+•Engineered Spring Boot microservices and REST APIs with Spring Security and database integration, handling 10K+
+API requests daily.
+•Streamlined infrastructure provisioning and deployment workflows using Terraform, Ansible, and AWS services
+including EC2, VPC, S3, IAM, and CloudWatch.
+•Enhanced cloud-native deployment workflows across Kubernetes environments, increasing scalability,
+infrastructure reliability, and deployment efficiency for containerized applications.
+•Supported scalable MLOps workflows using Kafka, Spark, MLflow, and FastAPI for real-time data processing, model
+tracking, and deployment orchestration.
+•Collaborated with Frontend, QA, and DevOps teams in Agile sprints, contributing to 20+ successful production
+deployments.
+
+PROJECTS
+End-to-End DevOps Automation Platform July 2025 - Nov 2025
+•Designed a scalable CI/CD platform using GitHub, Jenkins, Docker, Kubernetes, Terraform, Ansible, and AWS for
+multi-node deployments.
+•Orchestrated Docker image builds, Kubernetes deployments, infrastructure provisioning, and monitoring using
+SonarQube, Prometheus, Grafana, and AWS CloudWatch.
+
+AI Chatbot with Deployment Automation Nov 2025 - Feb 2026
+•Engineered a real-time AI chatbot using FastAPI, React, WebSockets, Redis, Qdrant, and Ollama with JWT
+authentication.
+•Implemented deployment orchestration using Celery and Redis for SSH-based remote execution with centralized
+logging and MySQL persistence.
+
+Real-Time MLOps Purchase Prediction Pipeline Feb 2026 - May 2026
+•Constructed an end-to-end MLOps pipeline using Kafka, Apache Spark, MLflow, FastAPI, and AWS for retail
+purchase prediction across 6.5M+ transactions.
+•Architected scalable data ingestion, preprocessing, model training, experiment tracking, and API deployment
+workflows using Kafka, Spark, S3, and MLflow.
+
+CERTIFICATES
+Software Development Engineer
+Data Analytics Using Power BI
+Microsoft certified Azure AI
+Oracle Cloud Infrastructure AI
