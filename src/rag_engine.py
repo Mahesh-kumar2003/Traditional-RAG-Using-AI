@@ -10,8 +10,13 @@ from langchain_groq import ChatGroq
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
+from pathlib import Path
+
 
 load_dotenv()
+DB_dir = "/tmp/chroma_db"
+
+Path(DB_dir).mkdir(parents=True, exist_ok=True)
 
 
 ## Data ingestion pipeline 
